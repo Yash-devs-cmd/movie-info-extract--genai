@@ -1,0 +1,46 @@
+# Core
+langchain
+langchain-core
+langchain-community
+
+# LLM providers
+langchain-openai
+langchain-anthropic
+langchain-google-genai
+langchain-mistralai
+
+# API
+fastapi
+uvicorn
+httpx
+requests
+
+# Env
+python-dotenv
+
+# Token + validation
+tiktoken
+pydantic
+
+# Vector DB
+faiss-cpu
+chromadb
+
+# Embeddings
+sentence-transformers
+
+# Document parsing
+pypdf
+beautifulsoup4
+lxml
+unstructured
+
+# Tools
+duckduckgo-search
+wikipedia
+
+# Dev
+ipykernel
+rich
+loguru
+streamlit
